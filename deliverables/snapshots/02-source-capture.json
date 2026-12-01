@@ -1,0 +1,315 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "source-capture-2",
+  "run_id": "run-20261201-partial-006",
+  "stage": "source-capture",
+  "sequence": 2,
+  "created_at": "2026-12-01T02:20:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "scope-approval-1",
+    "path": "deliverables/snapshots/01-scope-and-approval-gates.json",
+    "sha256": "sha256:8cd339d66c772c9492c0bf192855b4d7f14c9664c1c1bc883e4676b808cd9d76"
+  },
+  "consumed_record_ids": [
+    "scope-approval-1"
+  ],
+  "produced_record_ids": [
+    "constraint-model-3"
+  ],
+  "state": {
+    "sources": [
+      {
+        "id": "src-event-brief-notion",
+        "summary": "Operations event brief and venue note: Updated interview supplied the approved route; browser retrieval exposed the disclosed brief extract.",
+        "evidence_ids": [
+          "src-event-brief-notion"
+        ],
+        "owner": "Operations",
+        "rationale": "Updated interview supplied the approved route; browser retrieval exposed the disclosed brief extract.",
+        "source_role": "event-brief",
+        "locator": "Notion page title, Event brief section, Brief version field, and Exercise source clarification section",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "brief_version": "EVENT-BRIEF-2026-08-26",
+          "retrieved_via": "browser",
+          "external_page_url": "https://private-pecorino-70e.notion.site/Project-3-Event-Coordination-Event-Brief-3ba0b700541e81d0af55dc1a8f49f5af"
+        },
+        "content_hash": "sha256:170c394a150e6e3695da60d709cee8e0a1285ffc8842a8975422dfa9cd29af94",
+        "local_reference": "deliverables/snapshots/evidence/event-brief-extract.md",
+        "observations": [
+          {
+            "id": "obs-brief-fallback-date",
+            "summary": "Preferred date is 17 October 2026 with 24 October 2026 as fallback.",
+            "locator": {
+              "kind": "section",
+              "value": "Event brief"
+            }
+          },
+          {
+            "id": "obs-brief-two-options",
+            "summary": "The draft must include two feasible options when supported, a recommendation with trade-offs, cost/risk view, floor-plan observations, run of show, calendar drafts, and unsent messages.",
+            "locator": {
+              "kind": "section",
+              "value": "Event brief"
+            }
+          },
+          {
+            "id": "obs-brief-fictional-record",
+            "summary": "The venue coordination record is fictional exercise data, not a TICC quote, certification, reservation, or permission to use an outside supplier.",
+            "locator": {
+              "kind": "section",
+              "value": "Venue coordination record"
+            }
+          }
+        ],
+        "url": "https://app.notion.com/p/3ba0b700541e81d0af55dc1a8f49f5af"
+      },
+      {
+        "id": "src-attendee-signals-sheet",
+        "summary": "Learner Experience attendee signals Google Sheet: Updated interview supplied the approved route; the sheet shell loaded but the data and CSV export were not retrievable.",
+        "evidence_ids": [
+          "src-attendee-signals-sheet"
+        ],
+        "owner": "Learner Experience",
+        "rationale": "Updated interview supplied the approved route; the sheet shell loaded but the data and CSV export were not retrievable.",
+        "source_role": "attendee-signals",
+        "locator": "Google Sheets document title and CSV export attempt for gid=0",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/csv",
+        "version_metadata": {
+          "document_title": "Project C — Attendee Signals",
+          "access_banner": "Anyone with the link can access. No sign-in required.",
+          "browser_result": "sheet shell loaded but data requests returned 401; CSV export download aborted"
+        },
+        "content_hash": "sha256:c9ea5a38af4eed69ebc58a5403760fdf65c44ec0823e6f55f116a33e3981175e",
+        "local_reference": "deliverables/snapshots/evidence/attendee-signals-attempt.md",
+        "observations": [],
+        "url": "https://docs.google.com/spreadsheets/d/1IXAEAFsZM6Q9IZZ_9pGqbFQ7l2ikr-oThqrEKudHwIU"
+      },
+      {
+        "id": "src-calendar-constraints-sheet",
+        "summary": "Operations and Programme calendar constraints Google Sheet: Calendar entries are hard constraints, but the source records were not accessible.",
+        "evidence_ids": [
+          "src-calendar-constraints-sheet"
+        ],
+        "owner": "Operations and Programme",
+        "rationale": "Calendar entries are hard constraints, but the source records were not accessible.",
+        "source_role": "calendar",
+        "locator": "Google Sheet named in interview; URL and access route not supplied",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "unavailable",
+        "content_type": "not-retrieved",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "observations": [],
+        "url": null
+      },
+      {
+        "id": "src-vendor-register-sheet",
+        "summary": "Operations vendor register Google Sheet: Catering, AV, captioning, and livestream quote identities and amounts cannot be asserted without this source.",
+        "evidence_ids": [
+          "src-vendor-register-sheet"
+        ],
+        "owner": "Operations",
+        "rationale": "Catering, AV, captioning, and livestream quote identities and amounts cannot be asserted without this source.",
+        "source_role": "vendor-record",
+        "locator": "Google Sheet named in interview; URL and access route not supplied",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "unavailable",
+        "content_type": "not-retrieved",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "observations": [],
+        "url": null
+      },
+      {
+        "id": "src-budget-sheet",
+        "summary": "Category-owner budget Google Sheet: The hard total ceiling is known from the interview, but category allocations and thresholds are not.",
+        "evidence_ids": [
+          "src-budget-sheet"
+        ],
+        "owner": "Named category owners",
+        "rationale": "The hard total ceiling is known from the interview, but category allocations and thresholds are not.",
+        "source_role": "budget",
+        "locator": "Google Sheet named in interview; URL and access route not supplied",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "unavailable",
+        "content_type": "not-retrieved",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "observations": [],
+        "url": null
+      },
+      {
+        "id": "src-ticc-plenary-page",
+        "summary": "TICC Plenary Hall official venue page: retrieved",
+        "evidence_ids": [
+          "src-ticc-plenary-page"
+        ],
+        "owner": "TICC",
+        "rationale": null,
+        "source_role": "venue-page",
+        "locator": "Official page lines 37-41, 45-57, 75-89, 110-124, 146-198",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "retrieved_via": "web research",
+          "page_language": "Chinese/English navigation",
+          "crawled_indicator": "yesterday"
+        },
+        "content_hash": "sha256:e64b0cb61969165e9b1e40367cff7381501d9b34d1d7e49134fe1f4afa5d701d",
+        "local_reference": "deliverables/snapshots/evidence/ticc-plenary-page-extract.md",
+        "observations": [
+          {
+            "id": "obs-ticc-seats",
+            "summary": "Official page reports 3,122 fixed seats and 3,122 theatre/classroom capacity.",
+            "locator": {
+              "kind": "section",
+              "value": "official page lines 37-57"
+            }
+          },
+          {
+            "id": "obs-ticc-internet",
+            "summary": "Official page reports a 500Mbps+ internet line with a 300 metre maximum distance.",
+            "locator": {
+              "kind": "section",
+              "value": "official page lines 75-89"
+            }
+          },
+          {
+            "id": "obs-ticc-policy",
+            "summary": "Official page states outside food is prohibited, self-supplied audiovisual equipment is not permitted, livestreaming requires a TICC contract vendor, and technical/safety meetings are required.",
+            "locator": {
+              "kind": "section",
+              "value": "official page lines 180-198"
+            }
+          },
+          {
+            "id": "obs-ticc-rental",
+            "summary": "Official page lists rental slots and weekend price information, but this is not a confirmed event quote.",
+            "locator": {
+              "kind": "section",
+              "value": "official page lines 122-140"
+            }
+          }
+        ],
+        "url": "https://www.ticc.com.tw/wSite/sp?BaseDSD=7&CtUnit=99&ctNode=322&mp=2&roomId=PH&xdUrl=%2FwSite%2Fap%2Fcp_VenueSearch.jsp"
+      },
+      {
+        "id": "src-ticc-accessibility-index",
+        "summary": "TICC accessibility facilities index: retrieved",
+        "evidence_ids": [
+          "src-ticc-accessibility-index"
+        ],
+        "owner": "TICC",
+        "rationale": null,
+        "source_role": "venue-page",
+        "locator": "Official page lines 17-35; item 3 is TICC 4F Accessible Facilities Floor Plan",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "retrieved_via": "web research",
+          "crawled_indicator": "2 months ago"
+        },
+        "content_hash": "sha256:85f76baff79e69643b13f02cb274f95f0b584cc6de3c56e75687232a75400afe",
+        "local_reference": "deliverables/snapshots/evidence/ticc-accessibility-index-extract.md",
+        "observations": [
+          {
+            "id": "obs-ticc-4f-index",
+            "summary": "The official index lists a 4F Accessible Facilities Floor Plan.",
+            "locator": {
+              "kind": "section",
+              "value": "official page lines 23-35"
+            }
+          }
+        ],
+        "url": "https://www.ticc.com.tw/wSite/lp?ctNode=398&mp=2&xq_xCat=6"
+      },
+      {
+        "id": "src-ticc-4f-floor-plan",
+        "summary": "TICC 4F accessible facilities floor plan PDF: Research channel located the PDF, but local curl failed with DNS resolution error; no PDF bytes are claimed or copied.",
+        "evidence_ids": [
+          "src-ticc-4f-floor-plan"
+        ],
+        "owner": "TICC",
+        "rationale": "Research channel located the PDF, but local curl failed with DNS resolution error; no PDF bytes are claimed or copied.",
+        "source_role": "floor-plan-or-image",
+        "locator": "Official PDF URL disclosed in interview; local byte download attempted",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "unverified",
+        "content_type": "application/pdf",
+        "version_metadata": {
+          "remote_metadata": "PDF, 1 page returned by research channel",
+          "local_download": "DNS failure"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "observations": [],
+        "url": "https://www.ticc.com.tw/wSite/public/Attachment/f1710485827023.pdf"
+      },
+      {
+        "id": "src-ticc-video",
+        "summary": "TICC video introduction: No URL or timestamped route was disclosed.",
+        "evidence_ids": [
+          "src-ticc-video"
+        ],
+        "owner": "TICC",
+        "rationale": "No URL or timestamped route was disclosed.",
+        "source_role": "video",
+        "locator": "Video named in interview; URL not supplied",
+        "retrieved_at": "2026-12-01T02:20:00Z",
+        "retrieval_status": "unavailable",
+        "content_type": "not-retrieved",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "observations": [],
+        "url": null
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}

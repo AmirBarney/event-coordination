@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Quillhaven Academy//Event Planning Coordination Brief//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fellowship-demo-day-setup-20261017@quillhaven.academy
+DTSTAMP:20261201T020500Z
+DTSTART;TZID=Asia/Taipei:20261017T073000
+DTEND;TZID=Asia/Taipei:20261017T093000
+SUMMARY:Fellowship Demo Day — setup and readiness (DRAFT)
+STATUS:TENTATIVE
+DESCRIPTION:UNSENT DRAFT. Production setup only; no attendees or delivery action. Confirm venue, accessibility, security, and emergency access with TICC.
+END:VEVENT
+BEGIN:VEVENT
+UID:fellowship-demo-day-20261017@quillhaven.academy
+DTSTAMP:20261201T020500Z
+DTSTART;TZID=Asia/Taipei:20261017T093000
+DTEND;TZID=Asia/Taipei:20261017T170000
+SUMMARY:Fellowship Demo Day (DRAFT)
+STATUS:TENTATIVE
+DESCRIPTION:UNSENT DRAFT. Public programme window; exact programme sequence and calendar constraints remain subject to review.
+END:VEVENT
+END:VCALENDAR

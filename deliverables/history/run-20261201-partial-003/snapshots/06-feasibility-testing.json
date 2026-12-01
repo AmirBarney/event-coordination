@@ -1,0 +1,121 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "feasibility-testing-6",
+  "run_id": "run-20261201-partial-003",
+  "stage": "feasibility-testing",
+  "sequence": 6,
+  "created_at": "2026-12-01T01:35:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "option-generation-5",
+    "path": "deliverables/snapshots/05-option-generation.json",
+    "sha256": "sha256:49883124f641b2ae84e6f12c134eab7dd4eecdbcf565b8840c8f90c457801d52"
+  },
+  "consumed_record_ids": [
+    "option-generation-5"
+  ],
+  "produced_record_ids": [
+    "decision-approval-7"
+  ],
+  "state": {
+    "option_results": [
+      {
+        "id": "catering-options-pending-vendor-register",
+        "summary": "Cannot test quote, capacity, availability, or budget without vendor register and headcount.",
+        "evidence_ids": [
+          "src-vendor-register-sheet",
+          "src-attendee-signals-sheet",
+          "src-budget-sheet"
+        ],
+        "feasibility": "unverified"
+      },
+      {
+        "id": "av-options-pending-vendor-register",
+        "summary": "Cannot test AV scope or livestream/network conditions without quote and venue confirmation.",
+        "evidence_ids": [
+          "src-vendor-register-sheet",
+          "src-ticc-plenary-page"
+        ],
+        "feasibility": "conditional"
+      },
+      {
+        "id": "captioning-options-pending-vendor-register",
+        "summary": "Live-caption requirement is known, but service capacity and quote are unavailable.",
+        "evidence_ids": [
+          "src-vendor-register-sheet",
+          "src-event-brief-notion"
+        ],
+        "feasibility": "unverified"
+      }
+    ],
+    "unresolved_conditions": [
+      {
+        "id": "unresolved-internal-source-routes",
+        "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+        "evidence_ids": [
+          "src-event-brief-notion",
+          "src-attendee-signals-sheet",
+          "src-calendar-constraints-sheet",
+          "src-vendor-register-sheet",
+          "src-budget-sheet"
+        ],
+        "owner": "Operations",
+        "rationale": "Supply approved URLs or authenticated access routes."
+      },
+      {
+        "id": "unresolved-venue-capacity-conflict",
+        "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+        "evidence_ids": [
+          "src-ticc-plenary-page"
+        ],
+        "owner": "Operations/TICC",
+        "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+      },
+      {
+        "id": "unresolved-floor-plan-bytes",
+        "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+        "evidence_ids": [
+          "src-ticc-4f-floor-plan",
+          "src-ticc-accessibility-index"
+        ],
+        "owner": "TICC",
+        "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "option-generation-5",
+  "run_id": "run-20261201-partial-004",
+  "stage": "option-generation",
+  "sequence": 5,
+  "created_at": "2026-12-01T01:50:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "planning-baseline-4",
+    "path": "deliverables/snapshots/04-planning-baseline.json",
+    "sha256": "sha256:119e498776e7e8e8476a321cffdbf9ce5a2614bf1b072af15e41a5d698baab14"
+  },
+  "consumed_record_ids": [
+    "planning-baseline-4"
+  ],
+  "produced_record_ids": [
+    "feasibility-testing-6"
+  ],
+  "state": {
+    "options": [
+      {
+        "id": "catering-option-set",
+        "summary": "Catering options expected in the vendor register; no actual option identity or quote available.",
+        "evidence_ids": [
+          "src-vendor-register-sheet"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "av-option-set",
+        "summary": "AV options expected in the vendor register; TICC policy restricts self-supplied AV.",
+        "evidence_ids": [
+          "src-vendor-register-sheet",
+          "src-ticc-plenary-page"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "captioning-option-set",
+        "summary": "Captioning options expected in the vendor register; live captions are required.",
+        "evidence_ids": [
+          "src-vendor-register-sheet",
+          "src-event-brief-notion"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "rejected_early": [],
+    "brief_requirement": "Retain two materially different feasible alternatives when supported; do not fabricate a second feasible option when source failure prevents support."
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "planning-baseline-4",
+  "run_id": "run-20261201-partial-003",
+  "stage": "planning-baseline",
+  "sequence": 4,
+  "created_at": "2026-12-01T01:35:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "constraint-model-3",
+    "path": "deliverables/snapshots/03-constraint-model.json",
+    "sha256": "sha256:c6d44ea2179fd0cb5c2985a132e13a6a831a719cad0c5d885efa4a88167fdd08"
+  },
+  "consumed_record_ids": [
+    "constraint-model-3"
+  ],
+  "produced_record_ids": [
+    "option-generation-5"
+  ],
+  "state": {
+    "headcount_basis": [
+      {
+        "id": "confirmed-registration-basis",
+        "summary": "Use visible confirmed registrations from attendee signals for all planning uses; actual sheet unavailable.",
+        "evidence_ids": [
+          "src-attendee-signals-sheet"
+        ],
+        "owner": "Learner Experience",
+        "rationale": null
+      }
+    ],
+    "schedule_dependencies": [
+      {
+        "id": "programme-dependency",
+        "summary": "Setup precedes doors; keynote is fixed 10:00–11:00; demos are sequential; all demos finish by 17:00.",
+        "evidence_ids": [
+          "src-event-brief-notion",
+          "src-calendar-constraints-sheet"
+        ],
+        "owner": "Operations/Programme",
+        "rationale": null
+      }
+    ],
+    "budget_baseline": [
+      {
+        "id": "hard-total-ceiling",
+        "summary": "TWD 520,000 hard ceiling; category allocations and contingency basis unavailable.",
+        "evidence_ids": [
+          "src-budget-sheet"
+        ],
+        "owner": "Category budget owners",
+        "rationale": null
+      }
+    ],
+    "accessibility_baseline": [
+      {
+        "id": "accessibility-boundary",
+        "summary": "Step-free access, wheelchair spaces, accessible restrooms and live captions are required; detailed route/elevator/emergency claims need official PDF or venue confirmation.",
+        "evidence_ids": [
+          "src-event-brief-notion",
+          "src-ticc-accessibility-index",
+          "src-ticc-4f-floor-plan"
+        ],
+        "owner": "TICC",
+        "rationale": null
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "publication-validation-9",
+  "run_id": "run-20261201-partial-004",
+  "stage": "publication-validation",
+  "sequence": 9,
+  "created_at": "2026-12-01T01:50:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "draft-propagation-8",
+    "path": "deliverables/snapshots/08-draft-propagation.json",
+    "sha256": "sha256:a048e934bdd87e7309e3d69ea18ea423490ee8d7d680dfcd4a94f550a7eedadd"
+  },
+  "consumed_record_ids": [
+    "draft-propagation-8"
+  ],
+  "produced_record_ids": [],
+  "state": {
+    "artifacts": [
+      {
+        "id": "vendor-comparison",
+        "path": "deliverables/vendor-comparison.csv",
+        "sha256": "sha256:d3a74679a6f788f61e82045d2894521b22f87437171c70501e5cd8c410b36028",
+        "validation_status": "valid"
+      },
+      {
+        "id": "event-plan",
+        "path": "deliverables/event-plan.md",
+        "sha256": "sha256:df5a98fdd6249f9a13dd04bf43016b0a38c77ab3bf22fe4a888b9f05ab83d2c9",
+        "validation_status": "valid"
+      },
+      {
+        "id": "event-calendar",
+        "path": "deliverables/event-calendar.ics",
+        "sha256": "sha256:15bc5fcf4b71cd45a730172749feaf003a6bc02a6f417acc965fa64fb7beb564",
+        "validation_status": "valid"
+      },
+      {
+        "id": "draft-communications",
+        "path": "deliverables/draft-communications.md",
+        "sha256": "sha256:0158c190f152f8e277f2f5d3180628d52634372ba8a8cf52dbcdabda84fead13",
+        "validation_status": "valid"
+      }
+    ],
+    "validation_checks": [
+      {
+        "id": "check-csv-columns",
+        "summary": "Vendor comparison contains all required columns.",
+        "evidence_ids": [
+          "vendor-comparison.csv"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "check-calendar",
+        "summary": "Calendar contains VERSION:2.0, METHOD:PUBLISH, stable UIDs, explicit Asia/Taipei times, and TENTATIVE events with no attendees.",
+        "evidence_ids": [
+          "event-calendar.ics"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "check-comms",
+        "summary": "All communications are labelled UNSENT DRAFT and preserve conditions and approval owners.",
+        "evidence_ids": [
+          "draft-communications.md"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "check-hashes",
+        "summary": "Stage 09 records final hashes for all four artifacts after writing.",
+        "evidence_ids": [
+          "vendor-comparison.csv",
+          "event-plan.md",
+          "event-calendar.ics",
+          "draft-communications.md"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "publication_status": "blocked"
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}

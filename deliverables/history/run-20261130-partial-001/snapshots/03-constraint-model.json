@@ -1,0 +1,154 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "constraint-model-3",
+  "run_id": "run-20261130-partial-001",
+  "stage": "constraint-model",
+  "sequence": 3,
+  "created_at": "2026-11-30T20:00:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "source-capture-2",
+    "path": "deliverables/snapshots/02-source-capture.json",
+    "sha256": "sha256:cec1954001152d17b6415e8129466df85234631b16cd5ee9c4166cf731065d35"
+  },
+  "consumed_record_ids": [
+    "source-capture-2"
+  ],
+  "produced_record_ids": [
+    "planning-baseline-4"
+  ],
+  "state": {
+    "hard_constraints": [
+      {
+        "id": "date-time",
+        "summary": "2026-10-17, 09:30–17:00 Asia/Taipei; setup 07:30; teardown by 18:30.",
+        "evidence_ids": [
+          "src-event-brief-notion"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "all-demos",
+        "summary": "All 12 fellow demos are mandatory and cannot overlap the 10:00–11:00 keynote.",
+        "evidence_ids": [
+          "src-event-brief-notion"
+        ],
+        "owner": null,
+        "rationale": null
+      },
+      {
+        "id": "budget-ceiling",
+        "summary": "Total planning ceiling is hard at TWD 520,000.",
+        "evidence_ids": [
+          "src-budget-sheet"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "preferences": [
+      {
+        "id": "quiet-room",
+        "summary": "Use a staffed quiet room; stakeholder identified a V.I.P. Room capacity of 20.",
+        "evidence_ids": [
+          "src-event-brief-notion"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "draft-headcount",
+        "summary": "Expected 245 is retained as interview context only and is not used as confirmed planning headcount.",
+        "evidence_ids": [
+          "src-event-brief-notion"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "unknowns": [
+      {
+        "id": "unresolved-internal-source-routes",
+        "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+        "evidence_ids": [
+          "src-event-brief-notion",
+          "src-attendee-signals-sheet",
+          "src-calendar-constraints-sheet",
+          "src-vendor-register-sheet",
+          "src-budget-sheet"
+        ],
+        "owner": "Operations",
+        "rationale": "Supply approved URLs or authenticated access routes."
+      },
+      {
+        "id": "unresolved-venue-capacity-conflict",
+        "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+        "evidence_ids": [
+          "src-ticc-plenary-page"
+        ],
+        "owner": "Operations/TICC",
+        "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+      },
+      {
+        "id": "unresolved-floor-plan-bytes",
+        "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+        "evidence_ids": [
+          "src-ticc-4f-floor-plan",
+          "src-ticc-accessibility-index"
+        ],
+        "owner": "TICC",
+        "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "capacity-conflict",
+        "summary": "500-person stakeholder limit conflicts with official page's 3,122 fixed seats.",
+        "evidence_ids": [
+          "src-event-brief-notion",
+          "src-ticc-plenary-page"
+        ],
+        "owner": "Operations/TICC",
+        "rationale": null
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}

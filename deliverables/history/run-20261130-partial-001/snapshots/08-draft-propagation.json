@@ -1,0 +1,128 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "draft-propagation-8",
+  "run_id": "run-20261130-partial-001",
+  "stage": "draft-propagation",
+  "sequence": 8,
+  "created_at": "2026-11-30T20:00:00Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "decision-approval-7",
+    "path": "deliverables/snapshots/07-decision-and-approval.json",
+    "sha256": "sha256:5b94f770ceba1aabd7e0dd68fcbe69773bba337f26310a3475f7da75ca60d2c5"
+  },
+  "consumed_record_ids": [
+    "decision-approval-7"
+  ],
+  "produced_record_ids": [
+    "publication-validation-9"
+  ],
+  "state": {
+    "artifact_drafts": [
+      {
+        "id": "vendor-comparison",
+        "path": "deliverables/vendor-comparison.csv",
+        "sha256": "sha256:d3a74679a6f788f61e82045d2894521b22f87437171c70501e5cd8c410b36028",
+        "validation_status": "valid"
+      },
+      {
+        "id": "event-plan",
+        "path": "deliverables/event-plan.md",
+        "sha256": "sha256:c40d4b3446ca15ef75e7b8a686b726be7a6b43d8add813ca513f0b0724ee1c26",
+        "validation_status": "valid"
+      },
+      {
+        "id": "event-calendar",
+        "path": "deliverables/event-calendar.ics",
+        "sha256": "sha256:35d1853d612636ac90ce43c9cd37b65f517b8fd83264cbe167edd3847810f0b9",
+        "validation_status": "valid"
+      },
+      {
+        "id": "draft-communications",
+        "path": "deliverables/draft-communications.md",
+        "sha256": "sha256:0ba6d6f93e478a576d883741727e7c4fb3d2e83db32bf196860c20b31a8ef293",
+        "validation_status": "valid"
+      }
+    ],
+    "affected_dependencies": [
+      {
+        "id": "draft-dependencies",
+        "summary": "All four drafts use the same run ID, headcount policy, deferred recommendation, and unresolved-source basis.",
+        "evidence_ids": [
+          "decision-approval-7"
+        ],
+        "owner": null,
+        "rationale": null
+      }
+    ],
+    "unresolved_items": [
+      {
+        "id": "unresolved-internal-source-routes",
+        "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+        "evidence_ids": [
+          "src-event-brief-notion",
+          "src-attendee-signals-sheet",
+          "src-calendar-constraints-sheet",
+          "src-vendor-register-sheet",
+          "src-budget-sheet"
+        ],
+        "owner": "Operations",
+        "rationale": "Supply approved URLs or authenticated access routes."
+      },
+      {
+        "id": "unresolved-venue-capacity-conflict",
+        "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+        "evidence_ids": [
+          "src-ticc-plenary-page"
+        ],
+        "owner": "Operations/TICC",
+        "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+      },
+      {
+        "id": "unresolved-floor-plan-bytes",
+        "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+        "evidence_ids": [
+          "src-ticc-4f-floor-plan",
+          "src-ticc-accessibility-index"
+        ],
+        "owner": "TICC",
+        "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "unresolved-internal-source-routes",
+      "summary": "Internal Notion and Google Sheet routes were named but not supplied.",
+      "evidence_ids": [
+        "src-event-brief-notion",
+        "src-attendee-signals-sheet",
+        "src-calendar-constraints-sheet",
+        "src-vendor-register-sheet",
+        "src-budget-sheet"
+      ],
+      "owner": "Operations",
+      "rationale": "Supply approved URLs or authenticated access routes."
+    },
+    {
+      "id": "unresolved-venue-capacity-conflict",
+      "summary": "Stakeholder supplied a 500-person planning/fire limit; official TICC page reports 3,122 fixed seats.",
+      "evidence_ids": [
+        "src-ticc-plenary-page"
+      ],
+      "owner": "Operations/TICC",
+      "rationale": "Obtain venue confirmation of the applicable occupancy limit."
+    },
+    {
+      "id": "unresolved-floor-plan-bytes",
+      "summary": "The disclosed 4F PDF route was found by research but local bytes could not be saved after DNS failure.",
+      "evidence_ids": [
+        "src-ticc-4f-floor-plan",
+        "src-ticc-accessibility-index"
+      ],
+      "owner": "TICC",
+      "rationale": "Retrieve permitted PDF bytes through an approved route before making detailed spatial claims."
+    }
+  ],
+  "decisions": []
+}
