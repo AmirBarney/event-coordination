@@ -31,6 +31,7 @@
 | Recovery validation | New chain supersedes old run, preserves history, and hashes current artifacts | PASS: 9 snapshots, 4 artifacts, history retained | PASS |
 | TICC-request regeneration | Superseding run retains history and includes explicit venue questions | PASS: run `run-20261201-partial-003`, 9 snapshots, detailed request present | PASS |
 | Full requirements audit | Nine linked snapshots, four drafts, resolvable local source references, recovery history, calendar, and draft controls | PASS: run `run-20261201-partial-006` | PASS |
+| Final read-only test suite | Syntax, JSON, snapshot chain, recovery, source references, CSV, plan, calendar, draft controls, and Git status | PASS: current run `run-20261201-partial-006`; only local `.DS_Store` and `__pycache__/` remain untracked | PASS |
 
 ### Errors
 | Error | Resolution |
@@ -45,3 +46,4 @@
 | Requirements audit found duplicate manifest keys and empty recovery change IDs | Removed duplicate keys, recorded affected source IDs, archived prior run, regenerated, and revalidated. |
 | Push attempt blocked by macOS Git shim | `/usr/bin/git` requires active Xcode Command Line Tools; no alternate Git client is installed. Repository remote is configured as `origin` on `main`. |
 | Commit and push | Commit completed and pushed to `origin/main` | `d560b74 Add auditable event coordination planning workflow`; remote advanced successfully | PASS |
+| First final-test command used invalid `assert` syntax inside a list comprehension | Replaced it with `all(...)` and reran the suite successfully. |
